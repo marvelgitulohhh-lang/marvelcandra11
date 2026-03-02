@@ -405,8 +405,8 @@ class KalkulatorBilangan:
             hasil_des = da - db
         else:
             print("Operasi tidak valid!")
-            return
-        
+            returnclear
+            
         hasil = self.dari_desimal(hasil_des, base_val)
         nama = ['Biner','Oktal','Heksadesimal'][int(b)-1]
         
